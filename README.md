@@ -27,5 +27,5 @@ Restaurant, MenuItem, Customer, Address, Order, OrderItem, Rider, Payment, Ratin
 - `DBMS assignment.pdf` — assignment report and ER diagram
 - `DBMS assignment (Gundreddy Akshitha)_.drawio` — editable diagram source
 
-## Viewing the Diagram
-Open the `.drawio` file using [diagrams.net](https://app.diagrams.net/). The PDF provides a convenient view of the submitted report and diagram.
+
+
